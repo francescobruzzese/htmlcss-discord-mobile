@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+
+.debug {
+    border: 1px solid red;
+}
+
+.contenitore {
+    background-color: #3F49CC;
+    padding-bottom: 50px;
+}
+
+
+
+body {
+
+    width: 512px;
+    padding-bottom: 50px;
+}
+
+h1 {
+
+    font-family: "Sigmar", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.2;
+}
+
+p {
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+
+}
+
+h1,
+p {
+    color: white;
+}
+
+.paragrafo {
+    margin: 15px 0 10px 0;
+}
+
+.Download {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.link {
+    background-color: blue;
+    color: white;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 35px;
+    border-radius: 12px;
+}
+
+button {
+    padding: 10px 40px;
+    text-align: center;
+    width: 100%;
+    border: none;
+}
+
+article {
+    background-color: violet;
+    margin: 0 20px 40px 20px;
+    padding: 40px 40px;
+    position: relative;
+    border-radius: 12px;
+}
+
+#articlepic {
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+.logods,
+.occhi {
+    position: absolute;
+    top: -40px;
+    left: 40px;
+}
+
+.titolo {
+    text-align: center;
+}
+
+#titulo {
+
+    text-align: center;
+    line-height: 1.2;
+
+}
+
+section {
+    margin: 50px 70px 0px 70px;
+}
