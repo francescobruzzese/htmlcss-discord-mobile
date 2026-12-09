@@ -74,11 +74,13 @@ button {
 }
 
 article {
-    background-color: violet;
+    border: 2px solid black;
+    background: linear-gradient(135deg, rgb(221, 64, 187), rgb(209, 203, 214));
     margin: 0 20px 40px 20px;
     padding: 40px 40px;
     position: relative;
     border-radius: 12px;
+
 }
 
 #articlepic {
@@ -90,7 +92,8 @@ article {
 .occhi {
     position: absolute;
     top: -40px;
-    left: 40px;
+    left: 50%;
+    transform: translate(-50%, 0);
 }
 
 .titolo {
@@ -106,4 +109,12 @@ article {
 
 section {
     margin: 50px 70px 0px 70px;
+}
+
+.video {
+    margin-top: 15px;
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
 }
